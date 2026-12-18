@@ -1,5 +1,3 @@
-# Smart_AI_Agri_Tech
-
 # AgriMind AI
 
 ## Agentic AI-Powered Precision Agriculture Platform
